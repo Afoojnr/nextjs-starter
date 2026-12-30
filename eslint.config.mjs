@@ -60,6 +60,7 @@ export default defineConfig([
     'public/**',
     // Playwright's generated output, not source code
     'playwright-report/**',
-    'test-results/**'
+    'test-results/**',
+    'blob-report/**'
   ])
 ]);
